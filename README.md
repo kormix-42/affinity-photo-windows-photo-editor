@@ -1,0 +1,1 @@
+# affinity-photo-windows-photo-editor
